@@ -1,9 +1,9 @@
 {
-  "btc_price": "$46560",
+  "btc_price": "$47279",
   "dxy_value": "103.85",
   "ai_signal_name": "STABLE",
   "market_outlook": "NEUTRAL",
-  "ai_primary_driver": "BTC holding structure at 46560. DXY stability limiting volatility.",
+  "ai_primary_driver": "BTC holding structure at 47279. DXY stability limiting volatility.",
   "ai_safetrade_action": "Maintain core positions. Monitor $68k resistance level.",
   "investor_sentiment": "10",
   "live_performance": "+1.2% (24h)",
